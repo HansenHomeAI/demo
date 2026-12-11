@@ -1,3 +1,0 @@
-Vendored copy of the Hillst repo (commit 0a298e54a871e8b1b50250b96450eb68680444ff), served from this repo so the tour no longer
-depends on the old <owner>.github.io/Hillst/ URL, which stops working when the GitHub account is renamed.
-To update: copy the files from Hillst again.
